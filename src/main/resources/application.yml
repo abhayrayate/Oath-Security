@@ -1,0 +1,15 @@
+server:
+  port: 9090
+
+spring:
+  application:
+    name: Oath_App
+
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: Ov23liMkP9GTVEldFA7W
+            client-secret: 17f30cfa47f721d06e9b413213905ad8bd02767b
+            scope: read:user
